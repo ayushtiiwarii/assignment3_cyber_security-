@@ -1,0 +1,6 @@
+From: "Star Health Claims" <claims@starhealth-claims.example>
+To: billing.clerk@sunriseregional.example
+Subject: Pending claim form - please review
+Received: from mail.bulkhost.example (198.51.100.31); Fri, 30 Oct 2026 16:20:05 +0530
+Authentication-Results: spf=fail; dkim=none; dmarc=none
+Attachment: Insurance_Claim_Form.xlsm (macro-enabled)

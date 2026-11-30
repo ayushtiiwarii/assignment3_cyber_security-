@@ -1,0 +1,13 @@
+timestamp,host,event,detail
+2026-10-30 16:34:10,BILL-PC-07,process_start,EXCEL.EXE opened Insurance_Claim_Form.xlsm
+2026-10-30 16:34:41,BILL-PC-07,process_start,powershell.exe (child of EXCEL.EXE)
+2026-10-30 16:35:02,BILL-PC-07,file_create,C:\Users\Public\svchelper.exe
+2026-10-30 16:35:30,BILL-PC-07,registry_set,Run key SvcHelper
+2026-10-31 02:10:44,BILL-PC-07,process_access,LSASS memory read by svchelper.exe
+2026-11-01 11:20:05,FS-01,logon,RDP from BILL-PC-07 using svc_billing_adm
+2026-11-01 11:48:12,EMR-DB-02,logon,RDP from FS-01
+2026-11-01 23:05:00,EMR-DB-02,archive_created,patients_export.7z 38 GB
+2026-11-02 02:40:15,BKP-01,command,Backup repository wiped
+2026-11-02 03:12:30,FS-01,command,vssadmin delete shadows /all /quiet
+2026-11-02 03:15:00,FS-01,process_start,omega_lock.exe
+2026-11-02 03:50:00,FS-01,file_create,OMEGA_README.txt
